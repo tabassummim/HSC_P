@@ -34,3 +34,7 @@
 
 /* Step-by-step derivation: each step with its reason */
 .step-why { font-size: 0.8rem; opacity: 0.8; margin-top: -0.6rem; margin-bottom: 0.8rem; }
+
+/* Animated explainers */
+.explainer-frame { width: 100%; aspect-ratio: 16 / 12.6; border: 0; border-radius: 8px; background: #11131a; }
+.explainer-video { width: 100%; border-radius: 8px; background: #000; }

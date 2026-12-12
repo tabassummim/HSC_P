@@ -40,6 +40,24 @@ mkdocs.yml                     site settings + navigation menu
 6. **Add it to the menu** in `mkdocs.yml` under its chapter, and mark it ✅ in the chapter's `index.md`.
 7. **Push** — the site updates in about a minute.
 
+## Animated explainer videos (with Bangla narration)
+
+Each topic can have an animated explainer in `docs/explainers/<topic>/`:
+
+- `scenes.js` — the whole video: each scene has narration `lines` (caption + spoken text) and a `draw()` function. Animations are timed to when each line starts (`B[k]`), so the picture always follows the voice.
+- `../player.js` — shared player (play/pause, scrub, chapters, speed, voice switch). Copy `newton-2nd-law/` as the starting point for a new topic.
+
+Build steps after editing `scenes.js`:
+
+```bash
+pip install edge-tts playwright numpy && playwright install chromium   # once
+python tools/build_narration.py docs/explainers/<topic>   # both voices + timing.json (~4 min)
+python tools/render_video.py   docs/explainers/<topic>   # video-female.mp4 / video-male.mp4
+```
+
+Voices: Microsoft neural `bn-BD-NabanitaNeural` (female) and `bn-BD-PradeepNeural` (male).
+For YouTube/Facebook, upload the MP4s from the topic folder.
+
 ## Preview on your own computer (optional)
 
 ```bash

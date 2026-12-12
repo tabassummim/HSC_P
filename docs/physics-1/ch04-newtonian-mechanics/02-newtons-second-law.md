@@ -4,6 +4,24 @@ title: ভরবেগ ও নিউটনের দ্বিতীয় সূ
 
 # ভরবেগ ও নিউটনের দ্বিতীয় সূত্র
 
+## 🎬 আগে দেখো, তারপর পড়ো
+
+=== "A: অ্যানিমেশন প্লেয়ার"
+
+    <iframe class="explainer-frame" src="../../../explainers/newton-2nd-law/index.html" allowfullscreen loading="lazy" title="নিউটনের দ্বিতীয় সূত্র — অ্যানিমেশন"></iframe>
+
+    অধ্যায়ের বোতামে চাপ দিয়ে যেকোনো অংশে যাও। কণ্ঠ বদলাতে প্লেয়ারের নিচের মেনু ব্যবহার করো। [পুরো পর্দায় খোলো ↗](../../explainers/newton-2nd-law/index.html)
+
+=== "B: ভিডিও (নারী কণ্ঠ)"
+
+    <video class="explainer-video" controls preload="none" poster="../../../explainers/newton-2nd-law/poster.jpg" src="../../../explainers/newton-2nd-law/video-female.mp4"></video>
+
+=== "B: ভিডিও (পুরুষ কণ্ঠ)"
+
+    <video class="explainer-video" controls preload="none" poster="../../../explainers/newton-2nd-law/poster.jpg" src="../../../explainers/newton-2nd-law/video-male.mp4"></video>
+
+---
+
 ## 💡 এক লাইনে
 
 <div class="one-line">যত জোরে ধাক্কা, তত দ্রুত গতি বদলায়; যত ভারী জিনিস, তত কষ্টে বদলায়। গণিতের ভাষায়: F = ma</div>
