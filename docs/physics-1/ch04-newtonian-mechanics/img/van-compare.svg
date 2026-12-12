@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Hind Siliguri, Noto Sans Bengali, sans-serif">
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#e53935"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2e7d32"/></marker></defs>
+<rect width="760" height="360" fill="#fff"/>
+<text x="20" y="34" font-size="22" font-weight="bold">ক) খালি ভ্যান</text>
+<line x1="0" y1="150" x2="760" y2="150" stroke="#888" stroke-width="3"/>
+<line x1="60" y1="110" x2="150" y2="110" stroke="#e53935" stroke-width="6" marker-end="url(#r)"/>
+<text x="62" y="96" font-size="18" fill="#e53935">ধাক্কা F = 100 N</text>
+<rect x="170" y="85" width="160" height="45" fill="#3f51b5"/>
+<circle cx="200" cy="138" r="12"/><circle cx="300" cy="138" r="12"/>
+<line x1="360" y1="80" x2="600" y2="80" stroke="#2e7d32" stroke-width="6" marker-end="url(#g)"/>
+<text x="370" y="66" font-size="18" fill="#2e7d32">ত্বরণ বড় — ঝট করে চলে</text>
+<text x="20" y="214" font-size="22" font-weight="bold">খ) চালের বস্তা ভর্তি ভ্যান</text>
+<line x1="0" y1="330" x2="760" y2="330" stroke="#888" stroke-width="3"/>
+<line x1="60" y1="290" x2="150" y2="290" stroke="#e53935" stroke-width="6" marker-end="url(#r)"/>
+<text x="62" y="276" font-size="18" fill="#e53935">ধাক্কা F = 100 N</text>
+<rect x="170" y="265" width="160" height="45" fill="#3f51b5"/>
+<g fill="#c9a46b" stroke="#8d6e3f"><rect x="176" y="237" width="30" height="28"/><rect x="208" y="237" width="30" height="28"/><rect x="240" y="237" width="30" height="28"/><rect x="272" y="237" width="30" height="28"/><rect x="192" y="210" width="30" height="27"/><rect x="224" y="210" width="30" height="27"/><rect x="256" y="210" width="30" height="27"/></g>
+<circle cx="200" cy="318" r="12"/><circle cx="300" cy="318" r="12"/>
+<line x1="360" y1="250" x2="420" y2="250" stroke="#2e7d32" stroke-width="6" marker-end="url(#g)"/>
+<text x="430" y="256" font-size="18" fill="#2e7d32">ত্বরণ ছোট — ধীরে ধীরে চলে</text>
+</svg>

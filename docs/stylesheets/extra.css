@@ -1,0 +1,36 @@
+/* Slightly larger, comfortable Bangla reading */
+.md-typeset { font-size: 0.86rem; line-height: 1.8; }
+
+/* The one-line idea box at the top of every topic */
+.one-line {
+  border-left: 6px solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 1rem 0 1.5rem;
+}
+
+/* Figures: keep diagrams readable on phones */
+.md-typeset figure img { max-width: 100%; height: auto; background: #fff; border-radius: 4px; }
+.md-typeset figure figcaption { font-size: 0.78rem; opacity: 0.85; }
+
+/* Simulation boxes */
+.sim {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  padding: 0.8rem;
+  margin: 1rem 0;
+  background: var(--md-code-bg-color);
+}
+.sim canvas { width: 100%; height: auto; background: #fff; border-radius: 4px; display: block; }
+.sim .controls { display: grid; grid-template-columns: auto 1fr auto; gap: 0.4rem 0.8rem; align-items: center; margin-top: 0.6rem; }
+.sim .readout { font-weight: 600; margin-top: 0.5rem; }
+.sim button { padding: 0.3rem 0.9rem; margin-right: 0.4rem; border-radius: 4px; border: 1px solid var(--md-primary-fg-color); background: var(--md-primary-fg-color); color: #fff; cursor: pointer; }
+
+/* Embedded external simulations (PhET etc.) */
+.embed-sim { width: 100%; aspect-ratio: 16 / 10; border: 0; border-radius: 6px; }
+
+/* Step-by-step derivation: each step with its reason */
+.step-why { font-size: 0.8rem; opacity: 0.8; margin-top: -0.6rem; margin-bottom: 0.8rem; }

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-family="Hind Siliguri, Noto Sans Bengali, sans-serif">
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#e53935"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6d4c41"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#111"/></marker></defs>
+<rect width="640" height="220" fill="#fff"/>
+<line x1="0" y1="150" x2="640" y2="150" stroke="#888" stroke-width="3"/>
+<rect x="250" y="90" width="140" height="45" fill="#3f51b5"/><circle cx="280" cy="140" r="11"/><circle cx="360" cy="140" r="11"/>
+<line x1="390" y1="112" x2="560" y2="112" stroke="#e53935" stroke-width="6" marker-end="url(#r)"/>
+<text x="420" y="98" font-size="18" fill="#e53935">ধাক্কা 150 N</text>
+<line x1="250" y1="125" x2="180" y2="125" stroke="#6d4c41" stroke-width="6" marker-end="url(#b)"/>
+<text x="90" y="118" font-size="18" fill="#6d4c41">ঘর্ষণ 50 N</text>
+<line x1="250" y1="190" x2="360" y2="190" stroke="#111" stroke-width="5" marker-end="url(#k)"/>
+<text x="370" y="196" font-size="18" font-weight="bold">লব্ধি বল = 150 − 50 = 100 N</text>
+</svg>

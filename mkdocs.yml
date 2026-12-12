@@ -1,0 +1,81 @@
+site_name: সহজ পদার্থবিজ্ঞান — HSC
+site_description: জীবনের উদাহরণ থেকে শুরু করে HSC পদার্থবিজ্ঞানের ধারণা, সংজ্ঞা, সমীকরণ ও প্রতিপাদন — সহজ ভাষায়।
+# After the first deploy, set this to your Pages URL, e.g. https://tabassummim.github.io/hsc-physics/
+# site_url: https://tabassummim.github.io/hsc-physics/
+
+theme:
+  name: material
+  language: bn
+  font:
+    text: Hind Siliguri
+    code: JetBrains Mono
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: ডার্ক মোড
+    - scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: লাইট মোড
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - content.tabs.link
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_javascript:
+  - vendor/katex/katex.min.js
+  - vendor/katex/auto-render.min.js
+  - javascripts/katex.js
+  - javascripts/sims.js
+
+extra_css:
+  - vendor/katex/katex.min.css
+  - stylesheets/extra.css
+
+nav:
+  - হোম: index.md
+  - কীভাবে পড়বে: how-to-read.md
+  - পদার্থবিজ্ঞান ১ম পত্র:
+      - physics-1/index.md
+      - ১. ভৌতজগৎ ও পরিমাপ: physics-1/ch01-physical-world/index.md
+      - ২. ভেক্টর: physics-1/ch02-vector/index.md
+      - ৩. গতিবিদ্যা: physics-1/ch03-dynamics/index.md
+      - ৪. নিউটনিয়ান বলবিদ্যা:
+          - physics-1/ch04-newtonian-mechanics/index.md
+          - নিউটনের দ্বিতীয় সূত্র: physics-1/ch04-newtonian-mechanics/02-newtons-second-law.md
+      - ৫. কাজ, শক্তি ও ক্ষমতা: physics-1/ch05-work-energy-power/index.md
+      - ৬. মহাকর্ষ ও অভিকর্ষ: physics-1/ch06-gravitation/index.md
+      - ৭. পদার্থের গাঠনিক ধর্ম: physics-1/ch07-structural-properties/index.md
+      - ৮. পর্যাবৃত্ত গতি: physics-1/ch08-periodic-motion/index.md
+      - ৯. তরঙ্গ: physics-1/ch09-waves/index.md
+      - ১০. আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব: physics-1/ch10-ideal-gas/index.md
